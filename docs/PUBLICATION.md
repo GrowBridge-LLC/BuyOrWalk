@@ -12,4 +12,8 @@ The verifier accepts no pathname and opens no image file. Your shell chooses the
 
 The publishing checkout runs a local privacy scan and independent review before pushing. This revision contains the image verifier. A fresh clone does not install the maintainer's push checks.
 
-Run the unit tests with `python -I -B -m unittest discover -s tests -p test_preview_image.py`. In the publishing checkout the same suite also calls the verifier on each of the three original files in `gui/help`. Set `BOW_PREVIEW_IMAGES_REQUIRED=1` for a gallery check so a missing directory or image fails the run. This initial tools revision publishes the verifier separately from the screenshots.
+Run the unit tests with `python -I -B -m unittest discover -s tests -p test_preview_image.py`. The same suite also calls the verifier on each of the three original files in `gui/help`. Set `BOW_PREVIEW_IMAGES_REQUIRED=1` for a gallery check so a missing directory or image fails the run. This gallery revision includes the verifier and all three screenshots.
+
+## Security review
+
+On December 6, 2026, Daybreak completed a high-depth static review of the six files in the initial verifier commit and reported zero findings. Its scope covered the verifier, its tests and the accompanying text. The Windows application and the screenshots were outside that revision. The three gallery images received a separate visual, metadata and file-hash check. [Reviewed commit](https://github.com/GrowBridge-LLC/BuyOrWalk/commit/2b5f8c9cf251f0cb1a366b82e263ab775f6fd8ce)
