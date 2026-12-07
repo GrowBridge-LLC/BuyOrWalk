@@ -1,0 +1,752 @@
+{
+  "vendor": "multiple",
+  "driver": "620.85.02",
+  "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+  "scope": "Selected exact desktop product records. A known device ID corroborates only the marketed label shown; an unlisted ID or a shared product family cannot establish the board variant.",
+  "profiles": [
+    {
+      "profile": "gtx-1650",
+      "name": "GeForce GTX 1650",
+      "vendor": "10DE",
+      "devices": [
+        "1F0A",
+        "1F82",
+        "2188"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "1F0A",
+        "1F82",
+        "2188"
+      ]
+    },
+    {
+      "profile": "gtx-1650-super",
+      "name": "GeForce GTX 1650 SUPER",
+      "vendor": "10DE",
+      "devices": [
+        "2187"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2187"
+      ]
+    },
+    {
+      "profile": "gtx-1660",
+      "name": "GeForce GTX 1660",
+      "vendor": "10DE",
+      "devices": [
+        "2184"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2184"
+      ]
+    },
+    {
+      "profile": "gtx-1660-super",
+      "name": "GeForce GTX 1660 SUPER",
+      "vendor": "10DE",
+      "devices": [
+        "1F09",
+        "21C4"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "21C4"
+      ]
+    },
+    {
+      "profile": "gtx-1660-ti",
+      "name": "GeForce GTX 1660 Ti",
+      "vendor": "10DE",
+      "devices": [
+        "2182"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2182"
+      ]
+    },
+    {
+      "profile": "rtx-2060",
+      "name": "GeForce RTX 2060",
+      "vendor": "10DE",
+      "devices": [
+        "1E89",
+        "1F08"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "1E89",
+        "1F08"
+      ]
+    },
+    {
+      "profile": "rtx-2060-12gb",
+      "name": "GeForce RTX 2060 12GB",
+      "vendor": "10DE",
+      "devices": [
+        "1F03"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "1F03"
+      ]
+    },
+    {
+      "profile": "rtx-2060-super",
+      "name": "GeForce RTX 2060 SUPER",
+      "vendor": "10DE",
+      "devices": [
+        "1F06",
+        "1F42",
+        "1F47"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "1F06",
+        "1F42",
+        "1F47"
+      ]
+    },
+    {
+      "profile": "rtx-2070",
+      "name": "GeForce RTX 2070",
+      "vendor": "10DE",
+      "devices": [
+        "1F02",
+        "1F07"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "1F02",
+        "1F07"
+      ]
+    },
+    {
+      "profile": "rtx-2070-super",
+      "name": "GeForce RTX 2070 SUPER",
+      "vendor": "10DE",
+      "devices": [
+        "1E84",
+        "1EC2",
+        "1EC7"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "1E84",
+        "1EC2",
+        "1EC7"
+      ]
+    },
+    {
+      "profile": "rtx-2080",
+      "name": "GeForce RTX 2080",
+      "vendor": "10DE",
+      "devices": [
+        "1E82",
+        "1E87"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "1E82",
+        "1E87"
+      ]
+    },
+    {
+      "profile": "rtx-2080-super",
+      "name": "GeForce RTX 2080 SUPER",
+      "vendor": "10DE",
+      "devices": [
+        "1E81"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "1E81"
+      ]
+    },
+    {
+      "profile": "rtx-2080-ti",
+      "name": "GeForce RTX 2080 Ti",
+      "vendor": "10DE",
+      "devices": [
+        "1E04",
+        "1E07"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "1E04",
+        "1E07"
+      ]
+    },
+    {
+      "profile": "titan-rtx",
+      "name": "TITAN RTX",
+      "vendor": "10DE",
+      "devices": [
+        "1E02"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "1E02"
+      ]
+    },
+    {
+      "profile": "rtx-3050",
+      "name": "GeForce RTX 3050",
+      "vendor": "10DE",
+      "devices": [
+        "2507"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2507"
+      ]
+    },
+    {
+      "profile": "rtx-3050-6gb",
+      "name": "GeForce RTX 3050 6GB",
+      "vendor": "10DE",
+      "devices": [
+        "2584"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2584"
+      ]
+    },
+    {
+      "profile": "rtx-3050-8gb",
+      "name": "GeForce RTX 3050 8GB",
+      "vendor": "10DE",
+      "devices": [
+        "2582"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2582"
+      ]
+    },
+    {
+      "profile": "rtx-3060",
+      "name": "GeForce RTX 3060",
+      "vendor": "10DE",
+      "devices": [
+        "2487",
+        "2501",
+        "2503",
+        "2504",
+        "2544"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2487",
+        "2503",
+        "2504",
+        "2544"
+      ]
+    },
+    {
+      "profile": "rtx-3060-8gb",
+      "name": "GeForce RTX 3060 8GB",
+      "vendor": "10DE",
+      "devices": [
+        "24C7"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "24C7"
+      ]
+    },
+    {
+      "profile": "rtx-3060-12gb",
+      "name": "GeForce RTX 3060 12GB",
+      "vendor": "10DE",
+      "devices": [
+        "2509"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": []
+    },
+    {
+      "profile": "rtx-3060-ti",
+      "name": "GeForce RTX 3060 Ti",
+      "vendor": "10DE",
+      "devices": [
+        "2414",
+        "2486",
+        "2489",
+        "248E"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2414",
+        "2486",
+        "2489"
+      ]
+    },
+    {
+      "profile": "rtx-3060-ti-gddr6x",
+      "name": "GeForce RTX 3060 Ti GDDR6X",
+      "vendor": "10DE",
+      "devices": [
+        "24C9"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "24C9"
+      ]
+    },
+    {
+      "profile": "rtx-3070",
+      "name": "GeForce RTX 3070",
+      "vendor": "10DE",
+      "devices": [
+        "2484",
+        "2488",
+        "248D"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2484",
+        "2488"
+      ]
+    },
+    {
+      "profile": "rtx-3070-ti",
+      "name": "GeForce RTX 3070 Ti",
+      "vendor": "10DE",
+      "devices": [
+        "2207",
+        "2482",
+        "248C"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2207",
+        "2482"
+      ]
+    },
+    {
+      "profile": "rtx-3080",
+      "name": "GeForce RTX 3080",
+      "vendor": "10DE",
+      "devices": [
+        "2206",
+        "2216"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2206",
+        "2216"
+      ]
+    },
+    {
+      "profile": "rtx-3080-12gb",
+      "name": "GeForce RTX 3080 12GB",
+      "vendor": "10DE",
+      "devices": [
+        "220A"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "220A"
+      ]
+    },
+    {
+      "profile": "rtx-3080-ti",
+      "name": "GeForce RTX 3080 Ti",
+      "vendor": "10DE",
+      "devices": [
+        "2208"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2208"
+      ]
+    },
+    {
+      "profile": "rtx-3090",
+      "name": "GeForce RTX 3090",
+      "vendor": "10DE",
+      "devices": [
+        "2204"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2204"
+      ]
+    },
+    {
+      "profile": "rtx-3090-ti",
+      "name": "GeForce RTX 3090 Ti",
+      "vendor": "10DE",
+      "devices": [
+        "2203"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2203"
+      ]
+    },
+    {
+      "profile": "rtx-4060",
+      "name": "GeForce RTX 4060",
+      "vendor": "10DE",
+      "devices": [
+        "2808",
+        "2882"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2808",
+        "2882"
+      ]
+    },
+    {
+      "profile": "rtx-4060-ti",
+      "name": "GeForce RTX 4060 Ti",
+      "vendor": "10DE",
+      "devices": [
+        "2788",
+        "2803"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2788",
+        "2803"
+      ]
+    },
+    {
+      "profile": "rtx-4060-ti-16gb",
+      "name": "GeForce RTX 4060 Ti 16GB",
+      "vendor": "10DE",
+      "devices": [
+        "2805"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2805"
+      ]
+    },
+    {
+      "profile": "rtx-4070",
+      "name": "GeForce RTX 4070",
+      "vendor": "10DE",
+      "devices": [
+        "2709",
+        "2786"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2709",
+        "2786"
+      ]
+    },
+    {
+      "profile": "rtx-4070-super",
+      "name": "GeForce RTX 4070 SUPER",
+      "vendor": "10DE",
+      "devices": [
+        "2783"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2783"
+      ]
+    },
+    {
+      "profile": "rtx-4070-ti",
+      "name": "GeForce RTX 4070 Ti",
+      "vendor": "10DE",
+      "devices": [
+        "2782"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2782"
+      ]
+    },
+    {
+      "profile": "rtx-4070-ti-super",
+      "name": "GeForce RTX 4070 Ti SUPER",
+      "vendor": "10DE",
+      "devices": [
+        "2689",
+        "2705"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2689",
+        "2705"
+      ]
+    },
+    {
+      "profile": "rtx-4080",
+      "name": "GeForce RTX 4080",
+      "vendor": "10DE",
+      "devices": [
+        "2687",
+        "2704"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2704"
+      ]
+    },
+    {
+      "profile": "rtx-4080-super",
+      "name": "GeForce RTX 4080 SUPER",
+      "vendor": "10DE",
+      "devices": [
+        "2702",
+        "2703"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2702"
+      ]
+    },
+    {
+      "profile": "rtx-4090",
+      "name": "GeForce RTX 4090",
+      "vendor": "10DE",
+      "devices": [
+        "2684"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2684"
+      ]
+    },
+    {
+      "profile": "rtx-4090-d",
+      "name": "GeForce RTX 4090 D",
+      "vendor": "10DE",
+      "devices": [
+        "2685"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2685"
+      ]
+    },
+    {
+      "profile": "rtx-5050",
+      "name": "GeForce RTX 5050",
+      "vendor": "10DE",
+      "devices": [
+        "2D83"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2D83"
+      ]
+    },
+    {
+      "profile": "rtx-5060",
+      "name": "GeForce RTX 5060",
+      "vendor": "10DE",
+      "devices": [
+        "2D05",
+        "2F06"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2D05",
+        "2F06"
+      ]
+    },
+    {
+      "profile": "rtx-5060-ti",
+      "name": "GeForce RTX 5060 Ti",
+      "vendor": "10DE",
+      "devices": [
+        "2D04"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2D04"
+      ]
+    },
+    {
+      "profile": "rtx-5070",
+      "name": "GeForce RTX 5070",
+      "vendor": "10DE",
+      "devices": [
+        "2C09",
+        "2F04"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2C09",
+        "2F04"
+      ]
+    },
+    {
+      "profile": "rtx-5070-ti",
+      "name": "GeForce RTX 5070 Ti",
+      "vendor": "10DE",
+      "devices": [
+        "2C05"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2C05"
+      ]
+    },
+    {
+      "profile": "rtx-5080",
+      "name": "GeForce RTX 5080",
+      "vendor": "10DE",
+      "devices": [
+        "2C02"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2C02"
+      ]
+    },
+    {
+      "profile": "rtx-5090",
+      "name": "GeForce RTX 5090",
+      "vendor": "10DE",
+      "devices": [
+        "2B85"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2B85"
+      ]
+    },
+    {
+      "profile": "rtx-5090-d",
+      "name": "GeForce RTX 5090 D",
+      "vendor": "10DE",
+      "devices": [
+        "2B87"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2B87"
+      ]
+    },
+    {
+      "profile": "rtx-5090-d-v2",
+      "name": "GeForce RTX 5090 D V2",
+      "vendor": "10DE",
+      "devices": [
+        "2B8C"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "2B8C"
+      ]
+    },
+    {
+      "profile": "quadro-rtx-4000",
+      "name": "Quadro RTX 4000",
+      "vendor": "10DE",
+      "devices": [
+        "1EB1"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": [
+        "1EB1"
+      ]
+    },
+    {
+      "profile": "rtx-a4000",
+      "name": "RTX A4000",
+      "vendor": "10DE",
+      "devices": [
+        "24B0"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": []
+    },
+    {
+      "profile": "rtx-6000-ada",
+      "name": "RTX 6000 Ada Generation",
+      "vendor": "10DE",
+      "devices": [
+        "26B1"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": []
+    },
+    {
+      "profile": "tesla-p40",
+      "name": "Tesla P40",
+      "vendor": "10DE",
+      "devices": [
+        "1B38"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": []
+    },
+    {
+      "profile": "a100-pcie-40gb",
+      "name": "A100 PCIe 40GB",
+      "vendor": "10DE",
+      "devices": [
+        "20B1",
+        "20F1"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": []
+    },
+    {
+      "profile": "a100-pcie-80gb",
+      "name": "A100 PCIe 80GB",
+      "vendor": "10DE",
+      "devices": [
+        "20B5"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": []
+    },
+    {
+      "profile": "arc-a770",
+      "name": "Arc A770",
+      "vendor": "8086",
+      "devices": [
+        "56A0"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": []
+    },
+    {
+      "profile": "arc-a750",
+      "name": "Arc A750",
+      "vendor": "8086",
+      "devices": [
+        "56A1"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": []
+    },
+    {
+      "profile": "arc-b580",
+      "name": "Arc B580",
+      "vendor": "8086",
+      "devices": [
+        "E20B"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": []
+    },
+    {
+      "profile": "arc-b570",
+      "name": "Arc B570",
+      "vendor": "8086",
+      "devices": [
+        "E20C"
+      ],
+      "source": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+      "nvidia_confirmed_family_devices": []
+    }
+  ]
+}

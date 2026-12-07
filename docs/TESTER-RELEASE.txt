@@ -1,0 +1,9 @@
+BuyOrWalk tester agreement and limited release
+
+I will use BuyOrWalk only on equipment I own or have the owner's permission to test. I will select only tests the owner has authorized. I will back up important data before choosing a drive write and stay with the PC during load tests.
+
+Load tests raise power use and temperature. Unstable or damaged hardware can shut down, overheat or fail. A faulty or counterfeit drive can overwrite existing files even when a test writes only to free space. A hardware controller or sensor can give incomplete or incorrect readings. A passing report cannot guarantee that a component is safe, genuine or free of hidden defects.
+
+I voluntarily assume the inherent risks described above. To the extent permitted by applicable law, I release the BuyOrWalk authors and copyright holders from claims for equipment damage or data loss arising from those inherent risks when I choose to run these tests. I retain all rights and claims that applicable law does not allow me to waive.
+
+By choosing Accept and continue, I agree to these terms. This Windows account will remember my choice for this version of the agreement. Choosing Decline and exit ends setup before hardware checks start.

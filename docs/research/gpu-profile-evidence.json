@@ -1,0 +1,2310 @@
+{
+  "scope": "Partial offline identity references. Unspecified factory specifications remain unknown.",
+  "field_order": [
+    "chip",
+    "shaders",
+    "rops",
+    "tmus",
+    "bus_bits",
+    "vram_mib",
+    "mem_type",
+    "compute_cap",
+    "pcie",
+    "board_power_w"
+  ],
+  "sources": {
+    "pci.ids": "https://github.com/pciutils/pciids/blob/fdde6f857997c253868e190667b829f8db2e2e7e/pci.ids",
+    "nvidia.open": "https://github.com/NVIDIA/open-gpu-kernel-modules/blob/f6913565e860631c94879f463d0f3e0a7e7da9e2/README.md",
+    "amd.open": "https://github.com/GPUOpen-Tools/device_info/blob/dff4582fe929ae85e6224a5b4a8761eec4872d18/device_info.cpp",
+    "amd.rocm": "https://github.com/ROCm/ROCm/blob/63fd8390bf645ae3c0c715537025137127f892e3/docs/reference/gpu-specs.rst"
+  },
+  "profiles": [
+    {
+      "id": "gtx-1650",
+      "values": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {},
+      "field_devices": {}
+    },
+    {
+      "id": "gtx-1650-super",
+      "values": [
+        "TU116",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:2187"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:2187"
+        ]
+      }
+    },
+    {
+      "id": "gtx-1660",
+      "values": [
+        "TU116",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:2184"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:2184"
+        ]
+      }
+    },
+    {
+      "id": "gtx-1660-super",
+      "values": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {},
+      "field_devices": {}
+    },
+    {
+      "id": "gtx-1660-ti",
+      "values": [
+        "TU116",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:2182"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:2182"
+        ]
+      }
+    },
+    {
+      "id": "rtx-2060",
+      "values": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {},
+      "field_devices": {}
+    },
+    {
+      "id": "rtx-2060-12gb",
+      "values": [
+        "TU106",
+        null,
+        null,
+        null,
+        null,
+        12288,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:1F03"
+        ],
+        "vram_mib": [
+          "10DE:1F03"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:1F03"
+        ],
+        "vram_mib": [
+          "10DE:1F03"
+        ]
+      }
+    },
+    {
+      "id": "rtx-2060-super",
+      "values": [
+        "TU106",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:1F06",
+          "10DE:1F42",
+          "10DE:1F47"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:1F06",
+          "10DE:1F42",
+          "10DE:1F47"
+        ]
+      }
+    },
+    {
+      "id": "rtx-2070",
+      "values": [
+        "TU106",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:1F02",
+          "10DE:1F07"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:1F02",
+          "10DE:1F07"
+        ]
+      }
+    },
+    {
+      "id": "rtx-2070-super",
+      "values": [
+        "TU104",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:1E84",
+          "10DE:1EC2",
+          "10DE:1EC7"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:1E84",
+          "10DE:1EC2",
+          "10DE:1EC7"
+        ]
+      }
+    },
+    {
+      "id": "rtx-2080",
+      "values": [
+        "TU104",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:1E82",
+          "10DE:1E87"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:1E82",
+          "10DE:1E87"
+        ]
+      }
+    },
+    {
+      "id": "rtx-2080-super",
+      "values": [
+        "TU104",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:1E81"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:1E81"
+        ]
+      }
+    },
+    {
+      "id": "rtx-2080-ti",
+      "values": [
+        "TU102",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:1E04",
+          "10DE:1E07"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:1E04",
+          "10DE:1E07"
+        ]
+      }
+    },
+    {
+      "id": "titan-rtx",
+      "values": [
+        "TU102",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:1E02"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:1E02"
+        ]
+      }
+    },
+    {
+      "id": "rtx-3050",
+      "values": [
+        "GA106",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:2507"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:2507"
+        ]
+      }
+    },
+    {
+      "id": "rtx-3050-6gb",
+      "values": [
+        "GA107",
+        null,
+        null,
+        null,
+        null,
+        6144,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:2584"
+        ],
+        "vram_mib": [
+          "10DE:2584"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:2584"
+        ],
+        "vram_mib": [
+          "10DE:2584"
+        ]
+      }
+    },
+    {
+      "id": "rtx-3050-8gb",
+      "values": [
+        "GA107",
+        null,
+        null,
+        null,
+        null,
+        8192,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:2582"
+        ],
+        "vram_mib": [
+          "10DE:2582"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:2582"
+        ],
+        "vram_mib": [
+          "10DE:2582"
+        ]
+      }
+    },
+    {
+      "id": "rtx-3060",
+      "values": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {},
+      "field_devices": {}
+    },
+    {
+      "id": "rtx-3060-8gb",
+      "values": [
+        "GA104",
+        null,
+        null,
+        null,
+        null,
+        8192,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:24C7"
+        ],
+        "vram_mib": [
+          "10DE:24C7"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:24C7"
+        ],
+        "vram_mib": [
+          "10DE:24C7"
+        ]
+      }
+    },
+    {
+      "id": "rtx-3060-12gb",
+      "values": [
+        "GA106",
+        null,
+        null,
+        null,
+        null,
+        12288,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:2509"
+        ],
+        "vram_mib": [
+          "10DE:2509"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:2509"
+        ],
+        "vram_mib": [
+          "10DE:2509"
+        ]
+      }
+    },
+    {
+      "id": "rtx-3060-ti",
+      "values": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {},
+      "field_devices": {}
+    },
+    {
+      "id": "rtx-3060-ti-gddr6x",
+      "values": [
+        "GA104",
+        null,
+        null,
+        null,
+        null,
+        null,
+        "GDDR6X",
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:24C9"
+        ],
+        "mem_type": [
+          "10DE:24C9"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:24C9"
+        ],
+        "mem_type": [
+          "10DE:24C9"
+        ]
+      }
+    },
+    {
+      "id": "rtx-3070",
+      "values": [
+        "GA104",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:2484",
+          "10DE:2488",
+          "10DE:248D"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:2484",
+          "10DE:2488",
+          "10DE:248D"
+        ]
+      }
+    },
+    {
+      "id": "rtx-3070-ti",
+      "values": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {},
+      "field_devices": {}
+    },
+    {
+      "id": "rtx-3080",
+      "values": [
+        "GA102",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:2206",
+          "10DE:2216"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:2206",
+          "10DE:2216"
+        ]
+      }
+    },
+    {
+      "id": "rtx-3080-12gb",
+      "values": [
+        "GA102",
+        null,
+        null,
+        null,
+        null,
+        12288,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:220A"
+        ],
+        "vram_mib": [
+          "10DE:220A"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:220A"
+        ],
+        "vram_mib": [
+          "10DE:220A"
+        ]
+      }
+    },
+    {
+      "id": "rtx-3080-ti",
+      "values": [
+        "GA102",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:2208"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:2208"
+        ]
+      }
+    },
+    {
+      "id": "rtx-3090",
+      "values": [
+        "GA102",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:2204"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:2204"
+        ]
+      }
+    },
+    {
+      "id": "rtx-3090-ti",
+      "values": [
+        "GA102",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:2203"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:2203"
+        ]
+      }
+    },
+    {
+      "id": "rtx-4060",
+      "values": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {},
+      "field_devices": {}
+    },
+    {
+      "id": "rtx-4060-ti",
+      "values": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {},
+      "field_devices": {}
+    },
+    {
+      "id": "rtx-4060-ti-16gb",
+      "values": [
+        "AD106",
+        null,
+        null,
+        null,
+        null,
+        16384,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:2805"
+        ],
+        "vram_mib": [
+          "10DE:2805"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:2805"
+        ],
+        "vram_mib": [
+          "10DE:2805"
+        ]
+      }
+    },
+    {
+      "id": "rtx-4070",
+      "values": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {},
+      "field_devices": {}
+    },
+    {
+      "id": "rtx-4070-super",
+      "values": [
+        "AD104",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:2783"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:2783"
+        ]
+      }
+    },
+    {
+      "id": "rtx-4070-ti",
+      "values": [
+        "AD104",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:2782"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:2782"
+        ]
+      }
+    },
+    {
+      "id": "rtx-4070-ti-super",
+      "values": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {},
+      "field_devices": {}
+    },
+    {
+      "id": "rtx-4080",
+      "values": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {},
+      "field_devices": {}
+    },
+    {
+      "id": "rtx-4080-super",
+      "values": [
+        "AD103",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:2702",
+          "10DE:2703"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:2702",
+          "10DE:2703"
+        ]
+      }
+    },
+    {
+      "id": "rtx-4090",
+      "values": [
+        "AD102",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:2684"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:2684"
+        ]
+      }
+    },
+    {
+      "id": "rtx-4090-d",
+      "values": [
+        "AD102",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:2685"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:2685"
+        ]
+      }
+    },
+    {
+      "id": "rtx-5050",
+      "values": [
+        "GB207",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:2D83"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:2D83"
+        ]
+      }
+    },
+    {
+      "id": "rtx-5060",
+      "values": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {},
+      "field_devices": {}
+    },
+    {
+      "id": "rtx-5060-ti",
+      "values": [
+        "GB206",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:2D04"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:2D04"
+        ]
+      }
+    },
+    {
+      "id": "rtx-5070",
+      "values": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {},
+      "field_devices": {}
+    },
+    {
+      "id": "rtx-5070-ti",
+      "values": [
+        "GB203",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:2C05"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:2C05"
+        ]
+      }
+    },
+    {
+      "id": "rtx-5080",
+      "values": [
+        "GB203",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:2C02"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:2C02"
+        ]
+      }
+    },
+    {
+      "id": "rtx-5090",
+      "values": [
+        "GB202",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:2B85"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:2B85"
+        ]
+      }
+    },
+    {
+      "id": "rtx-5090-d",
+      "values": [
+        "GB202",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:2B87"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:2B87"
+        ]
+      }
+    },
+    {
+      "id": "rtx-5090-d-v2",
+      "values": [
+        "GB202",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:2B8C"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:2B8C"
+        ]
+      }
+    },
+    {
+      "id": "quadro-rtx-4000",
+      "values": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {},
+      "field_devices": {}
+    },
+    {
+      "id": "rtx-a4000",
+      "values": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {},
+      "field_devices": {}
+    },
+    {
+      "id": "rtx-6000-ada",
+      "values": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {},
+      "field_devices": {}
+    },
+    {
+      "id": "tesla-p40",
+      "values": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {},
+      "field_devices": {}
+    },
+    {
+      "id": "a100-pcie-40gb",
+      "values": [
+        "GA100",
+        null,
+        null,
+        null,
+        null,
+        40960,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:20B1",
+          "10DE:20F1"
+        ],
+        "vram_mib": [
+          "10DE:20B1",
+          "10DE:20F1"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:20B1",
+          "10DE:20F1"
+        ],
+        "vram_mib": [
+          "10DE:20B1",
+          "10DE:20F1"
+        ]
+      }
+    },
+    {
+      "id": "a100-pcie-80gb",
+      "values": [
+        "GA100",
+        null,
+        null,
+        null,
+        null,
+        81920,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "pci.ids",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "chip": [
+          "10DE:20B5"
+        ],
+        "vram_mib": [
+          "10DE:20B5"
+        ]
+      },
+      "field_devices": {
+        "chip": [
+          "10DE:20B5"
+        ],
+        "vram_mib": [
+          "10DE:20B5"
+        ]
+      }
+    },
+    {
+      "id": "arc-a770",
+      "values": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {},
+      "field_devices": {}
+    },
+    {
+      "id": "arc-a750",
+      "values": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {},
+      "field_devices": {}
+    },
+    {
+      "id": "arc-b580",
+      "values": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {},
+      "field_devices": {}
+    },
+    {
+      "id": "arc-b570",
+      "values": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {},
+      "field_devices": {}
+    },
+    {
+      "id": "rx-570",
+      "values": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {},
+      "field_devices": {}
+    },
+    {
+      "id": "rx-580",
+      "values": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {},
+      "field_devices": {}
+    },
+    {
+      "id": "rx-580-2048sp",
+      "values": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {},
+      "field_devices": {}
+    },
+    {
+      "id": "rx-7900-xtx",
+      "values": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        24576,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "amd.rocm",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "vram_mib": [
+          "Radeon RX 7900 XTX / VRAM (GiB)"
+        ]
+      },
+      "field_devices": {}
+    },
+    {
+      "id": "rx-7800-xt",
+      "values": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        16384,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "amd.rocm",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "vram_mib": [
+          "Radeon RX 7800 XT / VRAM (GiB)"
+        ]
+      },
+      "field_devices": {}
+    },
+    {
+      "id": "rx-7600",
+      "values": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        8192,
+        null,
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "missing",
+        "amd.rocm",
+        "missing",
+        "missing",
+        "missing",
+        "missing"
+      ],
+      "records": {
+        "vram_mib": [
+          "Radeon RX 7600 / VRAM (GiB)"
+        ]
+      },
+      "field_devices": {}
+    }
+  ]
+}

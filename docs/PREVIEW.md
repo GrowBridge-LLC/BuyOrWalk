@@ -2,6 +2,8 @@
 
 BuyOrWalk runs on Windows and lets a buyer inspect a single component, a combination of parts, or a whole PC. These screenshots show version 0.33 using simulated data. They illustrate the controls and do not describe a machine for sale.
 
+**[Open the full screenshot walkthrough](guide/Screenshots.md)** to see the setup drive plan, physical observations, sensor trends, offline Help and bug-report form. The [buyer guide](guide/Home.md) includes step-by-step instructions and [three practice visits](guide/Buyer-guide.md#three-visits-you-can-rehearse). The Windows kit is still in release testing.
+
 ## Choose the parts to inspect
 
 The assembly view shows where the major components sit. Select a part to open its details, or switch to the exploded view to see parts behind it. The illustration is a general layout. Use the detected inventory to identify the hardware in the machine.
