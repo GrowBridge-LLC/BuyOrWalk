@@ -25,6 +25,11 @@ class IllustratedGuideTests(unittest.TestCase):
         self.assertNotIn("each dial has its own unit, history and limit", readme)
         self.assertIn("no limit set", readme)
 
+    def test_readme_explains_when_the_cleanup_choice_is_made(self):
+        readme = (ROOT / "README.md").read_text(encoding="utf-8").lower()
+        self.assertIn("**ask** to decide after", readme)
+        self.assertIn("during onboarding", readme)
+
     def test_gallery_embeds_original_images_and_has_working_chapter_links(self):
         pages = list(GUIDE.glob("*.md"))
         self.assertGreaterEqual(len(pages), 13)

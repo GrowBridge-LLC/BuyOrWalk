@@ -10,7 +10,7 @@ Buying a used graphics card this weekend? Looking at an entire tower? BuyOrWalk 
 
 1. **Before you leave**, check [Releases](https://github.com/GrowBridge-LLC/BuyOrWalk/releases) for a Windows preview ZIP. When it’s available, extract the whole ZIP and open **Set up kit.wsf** on a connected Windows PC. The [setup guide](docs/guide/Installation-and-first-inspection.md) shows the USB space estimate and which tools to prepare.
 2. **At the seller’s PC**, get the owner’s permission and open **Inspect PC.wsf**. Choose the GPU, a combination of parts or the whole PC. If you’re buying a drive that still holds the owner’s files, leave capacity writes off. [Practice with a GPU, RAM kit or used drive](docs/guide/Buyer-guide.md#three-visits-you-can-rehearse).
-3. **Before you pay**, open the results. See what passed, what failed and what still needs evidence. After the report is saved, choose when to clean up or keep setup. [Read a result](docs/guide/Results-and-evidence.md) · [Reopen a report](docs/guide/Reports-and-support.md).
+3. **Before you pay**, open the results. See what passed, what failed and what still needs evidence. You choose a cleanup plan during onboarding. Select **Ask** to decide after reading the saved report. [Read a result](docs/guide/Results-and-evidence.md) · [Reopen a report](docs/guide/Reports-and-support.md).
 
 ![Six GPU gauges showing temperature, power, fan speed and load history](gui/help/gauges.png)
 
