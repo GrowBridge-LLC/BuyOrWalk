@@ -4,7 +4,7 @@ BuyOrWalk helps a buyer inspect a used Windows PC, a single component or several
 
 **[Open the illustrated buyer guide](docs/guide/Home.md)** to see how to prepare a kit, choose tests, read the gauges and reopen a saved report. The [screenshot walkthrough](docs/PREVIEW.md) shows the inspection dashboard, physical checklist and offline Help using simulated data.
 
-For a visit to a seller, [practice with the GPU, RAM and used-drive examples](docs/guide/Buyer-guide.md#three-visits-you-can-rehearse). The guide is readable here in the repository. The project's [GitHub Wiki](https://github.com/GrowBridge-LLC/BuyOrWalk/wiki) uses the same guide material.
+For a visit to a seller, [practice with the GPU, RAM and used-drive examples](docs/guide/Buyer-guide.md#three-visits-you-can-rehearse). The [GitHub Wiki](https://github.com/GrowBridge-LLC/BuyOrWalk/wiki) can redirect to the repository until its first page is saved. You can [read the complete guide here now](docs/guide/Home.md).
 
 ![Six GPU gauges showing temperature, power, fan speed and load history](gui/help/gauges.png)
 

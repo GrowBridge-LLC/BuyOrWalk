@@ -6,6 +6,8 @@ BuyOrWalk runs on Windows and lets a buyer inspect a single component, a combina
 
 ## Get the kit ready before you leave
 
+Check the [Releases page](https://github.com/GrowBridge-LLC/BuyOrWalk/releases) for a Windows preview under **Assets**. If it is empty, you can still follow every screen in this walkthrough while the kit is in testing.
+
 Download the Windows preview ZIP and choose **Extract All** in File Explorer. Copy the extracted folder to your USB drive. Open **Set up kit.wsf** on a connected Windows PC, check the drive shown in Setup and choose **Start setup**. Wait for the selected tools to finish downloading. If you want the local AI for the visit, let its model download here too. [Installation and first inspection](Installation-and-first-inspection.md)
 
 ![Drive setup showing the example USB drive and the space remaining after preparing the tools](../img/setup-drive-plan.png)
