@@ -2,7 +2,7 @@
 
 # Testing used hardware safely
 
-Use read-only inspection when ownership, cooling, power connections or backups are uncertain. Save open work. Stay with the equipment during a load. Stop using it if it shows liquid, electrical damage, smoke or a burning smell. An offline tool cannot inspect a cable or verify a backup for you.
+Wait for the owner’s permission before opening the inspection. This includes collecting read-only inventory. Agree on which parts you may inspect and save open work. If you are unsure about cooling, power connections or backups, stay within the approved read-only checks. Stay with the equipment during a workload. If you see liquid or electrical damage, smell burning or see smoke, stop using the equipment.
 
 | Situation | What to do | What the checker does |
 | --- | --- | --- |
