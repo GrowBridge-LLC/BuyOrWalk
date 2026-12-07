@@ -14,7 +14,7 @@ Buying a used graphics card this weekend? Looking at an entire tower? BuyOrWalk 
 
 ![Six GPU gauges showing temperature, power, fan speed and load history](gui/help/gauges.png)
 
-In this example, the GPU core reads **72 °C** against a **90 °C** limit. The fan reads **1,650 RPM** and says **no limit set**. Its 0–6,000 RPM range is the scale of the dial. The line beneath each dial shows recent readings. [Explore the dashboard and gauges](docs/guide/Dashboard.md).
+In this example, the GPU core reads **72 °C** against a **90 °C** limit. The fan reads **1,650 RPM** and says **no limit set**. Its 0–4,000 RPM range is the scale of the dial. The line beneath each dial shows recent readings. [Explore the dashboard and gauges](docs/guide/Dashboard.md).
 
 **Away from Wi-Fi?** In the dashboard, open **Help** and search for **first inspection walkthrough**. It works offline. From a browser you can also open the [GitHub Wiki](https://github.com/GrowBridge-LLC/BuyOrWalk/wiki). While its first page is being set up, use the [complete guide in this repository](docs/guide/Home.md).
 

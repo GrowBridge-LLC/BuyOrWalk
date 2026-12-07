@@ -26,7 +26,7 @@ The watcher follows the original USB volume even when Windows reuses its drive l
 
 Review the outcome for each tracked item. If cleanup fails, reconnect the original kit drive at its original path on the same PC and Windows account, then run Clean up.wsf. Finish pending cleanup before resuming. A resumed inspection has its own cleanup receipt for outstanding and new changes. Reports stay on the kit, the agreement stays with its Windows account, and shared runtimes and account sign-ins remain available.
 
-![Onboarding choices for keeping or cleaning tracked kit changes](../../gui/help/cleanup.png)
+![Report saved, with choices to clean up now, clean on USB removal or keep setup on this PC](../../gui/help/cleanup.png)
 
 Example from a simulated inspection.
 
