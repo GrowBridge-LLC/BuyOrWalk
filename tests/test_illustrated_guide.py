@@ -20,6 +20,11 @@ class IllustratedGuideTests(unittest.TestCase):
         self.assertIn("first inspection walkthrough", readme.lower())
         self.assertIn("offline", readme.lower())
 
+    def test_readme_distinguishes_a_gauge_range_from_a_verified_limit(self):
+        readme = (ROOT / "README.md").read_text(encoding="utf-8").lower()
+        self.assertNotIn("each dial has its own unit, history and limit", readme)
+        self.assertIn("no limit set", readme)
+
     def test_gallery_embeds_original_images_and_has_working_chapter_links(self):
         pages = list(GUIDE.glob("*.md"))
         self.assertGreaterEqual(len(pages), 13)
