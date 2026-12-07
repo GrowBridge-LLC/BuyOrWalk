@@ -32,7 +32,7 @@ Example from a simulated inspection.
 
 ## Send a bug report with diagnostic evidence
 
-Describe what happened in Report a bug and review the redacted preview. You can save the TXT offline. After a hardware safety stop, keep the saved readings and report. Leave the workload stopped.
+For a dashboard problem you can safely repeat, turn on Debug mode in Settings under Help and feedback. Repeat the action and select Save debug log. In Report a bug, review the redacted preview or save it offline. After a hardware safety stop, leave the workload stopped and keep the readings and report.
 
 For a dashboard problem you can repeat safely, such as a button that will not open a panel, turn on Debug mode under Settings, Help and feedback. The tab keeps up to 80 timestamped events. Switch Debug mode off to pause. Save debug log downloads a TXT. Clear debug log empties the tab’s log.
 

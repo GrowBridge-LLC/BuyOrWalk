@@ -1,0 +1,24 @@
+name: Public documentation
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Follow the README to the illustrated tour
+        run: python3 -I -B -m unittest discover -s tests -p test_illustrated_guide.py
+      - name: Check the original preview images
+        env:
+          BOW_PREVIEW_IMAGES_REQUIRED: '1'
+        run: python3 -I -B -m unittest discover -s tests -p test_preview_image.py

@@ -1,13 +1,23 @@
 # BuyOrWalk
 
-BuyOrWalk helps a buyer inspect a used Windows PC, a single component or several parts together. The dashboard shows the hardware it identified, the checks that ran, and the evidence behind a purchase recommendation.
+Buying a used graphics card this weekend? Looking at an entire tower? BuyOrWalk helps you check the parts in the deal and see which measurements support a purchase. You can practice the whole visit here before meeting the seller.
 
-**[Open the illustrated buyer guide](docs/guide/Home.md)** to see how to prepare a kit, choose tests, read the gauges and reopen a saved report. The [screenshot walkthrough](docs/PREVIEW.md) shows the inspection dashboard, physical checklist and offline Help using simulated data.
+**[Open the illustrated buyer guide](docs/guide/Home.md)** or go straight to the [ten-screen tour](docs/guide/Screenshots.md). The pictures come from the Windows app running simulated inspections.
 
-For a visit to a seller, [practice with the GPU, RAM and used-drive examples](docs/guide/Buyer-guide.md#three-visits-you-can-rehearse). The [GitHub Wiki](https://github.com/GrowBridge-LLC/BuyOrWalk/wiki) can redirect to the repository until its first page is saved. You can [read the complete guide here now](docs/guide/Home.md).
+![Inspector showing the assembled PC, the selected GPU check and its recent readings](docs/img/inspection-overview.png)
+
+### Try a visit from your desk
+
+1. **Before you leave**, check [Releases](https://github.com/GrowBridge-LLC/BuyOrWalk/releases) for a Windows preview ZIP. When it’s available, extract the whole ZIP and open **Set up kit.wsf** on a connected Windows PC. The [setup guide](docs/guide/Installation-and-first-inspection.md) shows the USB space estimate and which tools to prepare.
+2. **At the seller’s PC**, get the owner’s permission and open **Inspect PC.wsf**. Choose the GPU, a combination of parts or the whole PC. If you’re buying a drive that still holds the owner’s files, leave capacity writes off. [Practice with a GPU, RAM kit or used drive](docs/guide/Buyer-guide.md#three-visits-you-can-rehearse).
+3. **Before you pay**, open the results. See what passed, what failed and what still needs evidence. After the report is saved, choose when to clean up or keep setup. [Read a result](docs/guide/Results-and-evidence.md) · [Reopen a report](docs/guide/Reports-and-support.md).
 
 ![Six GPU gauges showing temperature, power, fan speed and load history](gui/help/gauges.png)
 
-The application source and prepared Windows kit are still undergoing release checks. Check [Releases](https://github.com/GrowBridge-LLC/BuyOrWalk/releases) before planning a visit that needs the kit. Hardware validation for version 1.0 is in progress.
+In this example, the GPU core reads **72 °C** and its memory junction reads **98 °C**. Each dial has its own unit, history and limit. The [dashboard guide](docs/guide/Dashboard.md) shows how to inspect an individual component and read its gauges.
+
+**Away from Wi-Fi?** In the dashboard, open **Help** and search for **first inspection walkthrough**. It works offline. From a browser you can also open the [GitHub Wiki](https://github.com/GrowBridge-LLC/BuyOrWalk/wiki). While its first page is being set up, use the [complete guide in this repository](docs/guide/Home.md).
+
+The application and prepared Windows kit are in release testing. If no Windows preview ZIP is listed under **Assets**, the illustrated tour is available now. [Check release availability](https://github.com/GrowBridge-LLC/BuyOrWalk/releases) · [See the roadmap](docs/guide/Roadmap.md).
 
 [How the three original gallery images are verified](docs/PUBLICATION.md) · [GPU data sources and license notices](docs/research/GPU-DATA-LICENSES.md) · [Project license](LICENSE)

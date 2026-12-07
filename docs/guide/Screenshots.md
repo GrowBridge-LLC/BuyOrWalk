@@ -54,7 +54,7 @@ Open **Evidence tools**, select **GPU specifications** and enter a model. In thi
 
 Read which checks passed, which found a problem and which could not run. You can review the saved report before choosing whether to keep the inspection setup or remove its temporary files.
 
-![End-of-inspection cleanup choices](../../gui/help/cleanup.png)
+![Report saved, with buttons to clean up this PC now, clean on USB removal or keep setup on this PC](../../gui/help/cleanup.png)
 
 Choose **Keep setup on this PC** on a bench you will use again. To show someone the results later, open **Report library.wsf** on the kit. A stopped run with no measured critical fault is listed as **Inspection incomplete**.
 
