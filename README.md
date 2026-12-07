@@ -2,7 +2,7 @@
 
 Buying a used graphics card this weekend? Looking at an entire tower? BuyOrWalk helps you check the parts in the deal and see which measurements support a purchase. You can practice the whole visit here before meeting the seller.
 
-**[Open the illustrated buyer guide](docs/guide/Home.md)** or go straight to the [ten-screen tour](docs/guide/Screenshots.md). The pictures come from the Windows app running simulated inspections.
+**[Open the illustrated buyer guide](docs/guide/Home.md)** or go straight to the [ten-screen tour](docs/guide/Screenshots.md). If the [GitHub Wiki](https://github.com/GrowBridge-LLC/BuyOrWalk/wiki) sends you back here, the guide in this repository has all 13 chapters. The pictures come from the Windows app running simulated inspections.
 
 ![Inspector showing the assembled PC, the selected GPU check and its recent readings](docs/img/inspection-overview.png)
 
@@ -16,7 +16,7 @@ Buying a used graphics card this weekend? Looking at an entire tower? BuyOrWalk 
 
 In this example, the GPU core reads **72 °C** against a **90 °C** limit. The fan reads **1,650 RPM** and says **no limit set**. Its 0–4,000 RPM range is the scale of the dial. The line beneath each dial shows recent readings. [Explore the dashboard and gauges](docs/guide/Dashboard.md).
 
-**Away from Wi-Fi?** In the dashboard, open **Help** and search for **first inspection walkthrough**. It works offline. From a browser you can also open the [GitHub Wiki](https://github.com/GrowBridge-LLC/BuyOrWalk/wiki). While its first page is being set up, use the [complete guide in this repository](docs/guide/Home.md).
+**Away from Wi-Fi?** In the dashboard, open **Help** and search for **first inspection walkthrough**. It works offline.
 
 The application and prepared Windows kit are in release testing. If no Windows preview ZIP is listed under **Assets**, the illustrated tour is available now. [Check release availability](https://github.com/GrowBridge-LLC/BuyOrWalk/releases) · [See the roadmap](docs/guide/Roadmap.md).
 

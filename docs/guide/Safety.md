@@ -53,4 +53,4 @@ A live run requires the tester's affirmative choice on the [limited release](../
 
 For distribution, have qualified counsel review the terms in the places the kit will be offered. In the U.S., electronic form can have legal effect while substantive rights and obligations continue to apply. [15 U.S.C. § 7001](https://uscode.house.gov/us/usc/119-124/t15/s7001/)
 
-[Wiki home](Home.md) · [Buyer guide](Buyer-guide.md) · [Project README](../../README.md)
+[Guide home](Home.md) · [Buyer guide](Buyer-guide.md) · [Project README](../../README.md)

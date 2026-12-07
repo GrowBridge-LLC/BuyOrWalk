@@ -34,4 +34,4 @@ For one drive, Estimated endurance remaining subtracts the reported wear percent
 
 For a battery, BuyOrWalk divides the reported full-charge capacity by the original design capacity. For example, 40 Wh at full charge against a 50 Wh design gives 80%. Windows must report valid capacities for the same pack. A zero, unknown or conflicting reading shows capacity as unavailable. Current charge and unplugged runtime are separate measurements.
 
-[Wiki home](Home.md) · [Buyer guide](Buyer-guide.md) · [Project README](../../README.md)
+[Guide home](Home.md) · [Buyer guide](Buyer-guide.md) · [Project README](../../README.md)

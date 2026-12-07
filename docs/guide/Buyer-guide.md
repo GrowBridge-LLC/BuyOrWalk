@@ -417,4 +417,4 @@ Choose **None** for the assistant during onboarding. The dashboard continues to 
 | "No model was detected. Type the model id." | GPU-Z found no matching card in the profile table | Type the seller's claimed model id by hand. |
 | "Could not set keep-awake" | Windows denied the sleep-block call | Do not let the PC go to sleep for the rest of the load test. |
 
-[Wiki home](Home.md) · [Buyer guide](Buyer-guide.md) · [Project README](../../README.md)
+[Guide home](Home.md) · [Buyer guide](Buyer-guide.md) · [Project README](../../README.md)

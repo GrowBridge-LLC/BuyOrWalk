@@ -30,4 +30,4 @@ Choose Yes only on a Windows account you control. On a seller's or shared accoun
 
 The online-reference switch in Settings and the switch in the evidence panel control the same tab session. Changing either updates both. Turn it off before asking a question to keep the optional lookup offline.
 
-[Wiki home](Home.md) · [Buyer guide](Buyer-guide.md) · [Project README](../../README.md)
+[Guide home](Home.md) · [Buyer guide](Buyer-guide.md) · [Project README](../../README.md)

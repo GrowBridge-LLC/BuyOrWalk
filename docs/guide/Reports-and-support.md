@@ -68,4 +68,4 @@ After saving the report, open Did BuyOrWalk help? to leave feedback on GitHub, s
 
 Each link opens an outside service and needs internet. Your inspection results remain available on the kit.
 
-[Wiki home](Home.md) · [Buyer guide](Buyer-guide.md) · [Project README](../../README.md)
+[Guide home](Home.md) · [Buyer guide](Buyer-guide.md) · [Project README](../../README.md)

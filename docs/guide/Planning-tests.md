@@ -40,4 +40,4 @@ For the physical checklist, inspect each applicable item and enter what you see.
 
 For a serial comparison, choose Yes when the two serials match and No when they differ. Choose Unavailable if the card's box is missing or either serial is unreadable. The report marks the comparison NOT TESTED. The required card-to-box check withholds BUY. For the advisory chassis-label comparison, choose Show BIOS serial if available. The private value disappears when you close it and is excluded from the report.
 
-[Wiki home](Home.md) · [Buyer guide](Buyer-guide.md) · [Project README](../../README.md)
+[Guide home](Home.md) · [Buyer guide](Buyer-guide.md) · [Project README](../../README.md)

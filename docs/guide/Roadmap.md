@@ -47,4 +47,4 @@ Before changing the verdict or the layout, replay the same inputs across all fou
 
 To report a problem, include the preview version, the step you reached, and what you expected to see. The app can prepare a diagnostic report for you to review before you share it. [GitHub feedback](https://github.com/GrowBridge-LLC/BuyOrWalk/issues)
 
-[Wiki home](Home.md) · [Buyer guide](Buyer-guide.md) · [Project README](../../README.md)
+[Guide home](Home.md) · [Buyer guide](Buyer-guide.md) · [Project README](../../README.md)

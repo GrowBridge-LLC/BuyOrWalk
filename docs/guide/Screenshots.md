@@ -68,10 +68,10 @@ Open **Report a bug**, describe what you saw and review the redacted preview. Yo
 
 ![The bug report form showing an example description, optional local log, redacted preview and sharing choices](../../gui/help/bug-report.png)
 
-[Explore the BuyOrWalk wiki](Home.md) · [Buyer’s guide](Buyer-guide.md) · [Hardware precautions](Safety.md)
+[Explore the field guide](Home.md) · [Buyer’s guide](Buyer-guide.md) · [Hardware precautions](Safety.md)
 
 ## Development status
 
 The dashboard and report have been exercised on real Windows hardware. A known-good system reached the report and kept its setup. Its GPU workload stopped at temperature preflight, so that run supplies no evidence of GPU stability under load. Full hardware validation and broader offline GPU specifications remain in progress.
 
-[Wiki home](Home.md) · [Buyer guide](Buyer-guide.md) · [Project README](../../README.md)
+[Guide home](Home.md) · [Buyer guide](Buyer-guide.md) · [Project README](../../README.md)

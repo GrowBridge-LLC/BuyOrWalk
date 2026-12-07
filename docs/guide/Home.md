@@ -17,4 +17,4 @@ This dashboard shows a simulated GPU inspection.
 
 ![Inspector dashboard showing the assembled tower, active GPU workload, hottest sample and component check coverage](../img/inspection-overview.png)
 
-[Wiki home](Home.md) · [Buyer guide](Buyer-guide.md) · [Project README](../../README.md)
+[Guide home](Home.md) · [Buyer guide](Buyer-guide.md) · [Project README](../../README.md)

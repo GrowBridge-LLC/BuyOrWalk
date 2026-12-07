@@ -14,4 +14,4 @@ After a live inspection, use Read browser adapter in Inspector or Bench to see w
 
 The browser may supply a vendor, architecture, device or description, or withhold these fields. On a multi-GPU machine its selected adapter can differ from the inspected card. Older reports can retain a historical browser throughput value. See the run’s engine measurements for current load-test results.
 
-[Wiki home](Home.md) · [Buyer guide](Buyer-guide.md) · [Project README](../../README.md)
+[Guide home](Home.md) · [Buyer guide](Buyer-guide.md) · [Project README](../../README.md)

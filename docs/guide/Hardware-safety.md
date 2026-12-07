@@ -32,4 +32,4 @@ The checker leaves kit-managed HWiNFO DIMM bus polling off during a live inspect
 
 Some utilities control both lighting and cooling. A version-specific iCUE issue corrupted DDR4 SPD configuration on affected modules. Avoid changing SPD permissions, flashing module data or stopping cooling services to obtain a temperature.
 
-[Wiki home](Home.md) · [Buyer guide](Buyer-guide.md) · [Project README](../../README.md)
+[Guide home](Home.md) · [Buyer guide](Buyer-guide.md) · [Project README](../../README.md)

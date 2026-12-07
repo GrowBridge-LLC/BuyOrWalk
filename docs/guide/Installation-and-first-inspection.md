@@ -51,4 +51,4 @@ Open **Help** in the paired dashboard. For example, search **assembled** to see 
 
 ![The offline Help search for assembled, with its matching illustrated article open](../img/offline-manual.png)
 
-[Wiki home](Home.md) · [Buyer guide](Buyer-guide.md) · [Project README](../../README.md)
+[Guide home](Home.md) · [Buyer guide](Buyer-guide.md) · [Project README](../../README.md)

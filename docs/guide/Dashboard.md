@@ -52,4 +52,4 @@ Appearance, tooltips and next-test suggestions stay on this kit across inspectio
 
 Desktop question notifications are off by default. Enable them here to let the browser ask for permission. A notification tells you to open BuyOrWalk and keeps question and answer text private.
 
-[Wiki home](Home.md) · [Buyer guide](Buyer-guide.md) · [Project README](../../README.md)
+[Guide home](Home.md) · [Buyer guide](Buyer-guide.md) · [Project README](../../README.md)

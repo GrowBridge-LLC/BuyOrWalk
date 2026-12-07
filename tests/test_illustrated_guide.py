@@ -10,6 +10,29 @@ PROJECT = "https://github.com/GrowBridge-LLC/BuyOrWalk"
 
 
 class IllustratedGuideTests(unittest.TestCase):
+    def test_readme_pairs_the_native_wiki_with_the_repository_guide_before_setup(self):
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        before_steps = readme.split("\n1. ", 1)[0]
+        guide_urls = ("docs/guide/Home.md", f"{PROJECT}/blob/main/docs/guide/Home.md")
+        for paragraph in before_steps.split("\n\n"):
+            links = re.findall(r"\[([^\]\n]+)\]\(([^)\s]+)\)", paragraph)
+            if any(url in guide_urls for _, url in links):
+                self.assertIn(("GitHub Wiki", f"{PROJECT}/wiki"), links)
+                break
+        else:
+            self.fail("Put the repository guide and GitHub Wiki together before the numbered setup steps.")
+        offline = next(p for p in readme.split("\n\n") if "first inspection walkthrough" in p.lower())
+        self.assertNotIn(f"{PROJECT}/wiki", offline)
+
+    def test_repository_tour_names_its_guide_home_links(self):
+        gallery = (GUIDE / "Screenshots.md").read_text(encoding="utf-8")
+        labels = re.findall(r"\[([^\]]+)\]\(Home\.md\)", gallery)
+        self.assertTrue(labels)
+        for label in labels:
+            with self.subTest(label=label):
+                self.assertIn("guide", label.lower())
+                self.assertNotIn("wiki", label.lower())
+
     def test_readme_opens_the_complete_tour_and_offers_offline_help(self):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         self.assertIn(f"]({PROJECT}/wiki)", readme)
